@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="1f049f2934b0cd85"><![CDATA[
+{
+  "version": 1,
+  "title": "Chat agents and permission levels",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 40.0,
+      "y": 40.0,
+      "text": "Chat agents and permission levels",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "chat",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 120.0,
+      "w": 240.0,
+      "h": 380.0,
+      "text": "",
+      "style": {
+        "fill": "none",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": 8.0,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "chatlabel",
+      "x": 54.0,
+      "y": 130.0,
+      "text": "Chat view: the agent picker",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "ask",
+      "kind": "rect",
+      "x": 60.0,
+      "y": 168.0,
+      "w": 200.0,
+      "h": 80.0,
+      "text": "Ask\nanswers with code blocks you apply; edits nothing",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "plan",
+      "kind": "rect",
+      "x": 60.0,
+      "y": 280.0,
+      "w": 200.0,
+      "h": 80.0,
+      "text": "Plan (/plan)\nresearches and writes a plan for you to approve",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "agent",
+      "kind": "rect",
+      "x": 60.0,
+      "y": 400.0,
+      "w": 200.0,
+      "h": 80.0,
+      "text": "Agent\nedits files, runs commands, iterates on results",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "plan",
+      "to": "agent",
+      "route": "straight",
+      "label": "approved plan"
+    },
+    {
+      "type": "shape",
+      "id": "perm",
+      "kind": "rect",
+      "x": 325.0,
+      "y": 375.0,
+      "w": 230.0,
+      "h": 130.0,
+      "text": "Permission level\nManual permissions (default): commands no rule allows wait for you; edits wait for Keep or Undo\nAssisted permissions\nAllow all",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "autopilot",
+      "kind": "rect",
+      "x": 340.0,
+      "y": 250.0,
+      "w": 200.0,
+      "h": 80.0,
+      "text": "Autopilot\na separate mode that keeps the agent working across turns",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "tools",
+      "kind": "rect",
+      "x": 590.0,
+      "y": 395.0,
+      "w": 170.0,
+      "h": 90.0,
+      "text": "Tool calls\nedit files, run terminal commands, call MCP tools",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "review",
+      "kind": "rect",
+      "x": 806.0,
+      "y": 395.0,
+      "w": 170.0,
+      "h": 90.0,
+      "text": "Your review\nKeep or Undo the saved edits, checkpoints, run the tests",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "agent",
+      "to": "perm",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "perm",
+      "to": "tools",
+      "route": "straight",
+      "label": ""
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "tools",
+      "to": "review",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "agent",
+      "to": "autopilot",
+      "from_side": "right",
+      "to_side": "left",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "policy",
+      "x": 40.0,
+      "y": 530.0,
+      "text": "When agent mode is turned off (the organization's agent mode policy, or VS Code's ChatAgentMode device policy), Agent disappears from the picker; Ask and the deprecated Edit remain.",
+      "w": 900.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 5
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M160 360L160 391" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M160 400L156 390L164 390Z" fill="#6b6a66"/><rect x="115.33" y="365.88" width="89.34" height="19.25" rx="2" fill="#ffffff"/><text x="160" y="380.38" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="160" dy="0">approved plan</tspan></text></g>
+<g id="conn2"><path d="M260 440L316 440" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M325 440L315 444L315 436Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M555 440L581 440" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M590 440L580 444L580 436Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M760 440L797 440" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M806 440L796 444L796 436Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M260 440L300 440L300 290L331 290" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M340 290L330 294L330 286Z" fill="#6b6a66"/></g>
+<g id="title"><text x="232.3" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="232.3" dy="0">Chat agents and permission levels</tspan></text></g>
+<g id="chat"><path d="M48 120H272A8 8 0 0 1 280 128V492A8 8 0 0 1 272 500H48A8 8 0 0 1 40 492V128A8 8 0 0 1 48 120Z" fill="none" stroke="#5b6672" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="chatlabel"><text x="143.69" y="144" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="143.69" dy="0">Chat view: the agent picker</tspan></text></g>
+<g id="ask"><path d="M60 168H260V248H60Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="160" y="196.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="160" dy="0">Ask</tspan><tspan x="160" dy="16.25">answers with code blocks you</tspan><tspan x="160" dy="16.25">apply; edits nothing</tspan></text></g>
+<g id="plan"><path d="M60 280H260V360H60Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="160" y="308.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="160" dy="0">Plan (/plan)</tspan><tspan x="160" dy="16.25">researches and writes a plan</tspan><tspan x="160" dy="16.25">for you to approve</tspan></text></g>
+<g id="agent"><path d="M60 400H260V480H60Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="160" y="428.63" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="160" dy="0">Agent</tspan><tspan x="160" dy="16.25">edits files, runs commands,</tspan><tspan x="160" dy="16.25">iterates on results</tspan></text></g>
+<g id="perm"><path d="M325 375H555V505H325Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="440" y="404.25" font-family="IBM Plex Sans" font-size="13" fill="#5c4100" text-anchor="middle"><tspan x="440" dy="0">Permission level</tspan><tspan x="440" dy="16.25">Manual permissions (default):</tspan><tspan x="440" dy="16.25">commands no rule allows wait for</tspan><tspan x="440" dy="16.25">you; edits wait for Keep or Undo</tspan><tspan x="440" dy="16.25">Assisted permissions</tspan><tspan x="440" dy="16.25">Allow all</tspan></text></g>
+<g id="autopilot"><path d="M340 250H540V330H340Z" fill="#f0efec" stroke="#898781" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><text x="440" y="278.63" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="440" dy="0">Autopilot</tspan><tspan x="440" dy="16.25">a separate mode that keeps</tspan><tspan x="440" dy="16.25">the agent working across turns</tspan></text></g>
+<g id="tools"><path d="M590 395H760V485H590Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="675" y="420.5" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="675" dy="0">Tool calls</tspan><tspan x="675" dy="16.25">edit files, run terminal</tspan><tspan x="675" dy="16.25">commands, call MCP</tspan><tspan x="675" dy="16.25">tools</tspan></text></g>
+<g id="review"><path d="M806 395H976V485H806Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="891" y="420.5" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="891" dy="0">Your review</tspan><tspan x="891" dy="16.25">Keep or Undo the saved</tspan><tspan x="891" dy="16.25">edits, checkpoints, run</tspan><tspan x="891" dy="16.25">the tests</tspan></text></g>
+<g id="policy"><text x="40" y="544" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="40" dy="0">When agent mode is turned off (the organization's agent mode policy, or VS Code's ChatAgentMode device policy), Agent disappears from the</tspan><tspan x="40" dy="17.5">picker; Ask and the deprecated Edit remain.</tspan></text></g>
+</g>
+</svg>

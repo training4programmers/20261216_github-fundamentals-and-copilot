@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="97decca01aee365d"><![CDATA[
+{
+  "version": 1,
+  "title": "Which Copilot surfaces read which customization",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 40.0,
+      "y": 40.0,
+      "text": "Which Copilot surfaces read which customization",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h0",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 110.0,
+      "w": 254.0,
+      "h": 50.0,
+      "text": "Customization (in the repository)",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h1",
+      "kind": "rect",
+      "x": 300.0,
+      "y": 110.0,
+      "w": 124.0,
+      "h": 50.0,
+      "text": "VS Code chat",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h2",
+      "kind": "rect",
+      "x": 430.0,
+      "y": 110.0,
+      "w": 124.0,
+      "h": 50.0,
+      "text": "Copilot CLI",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h3",
+      "kind": "rect",
+      "x": 560.0,
+      "y": 110.0,
+      "w": 124.0,
+      "h": 50.0,
+      "text": "Code review",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h4",
+      "kind": "rect",
+      "x": 690.0,
+      "y": 110.0,
+      "w": 124.0,
+      "h": 50.0,
+      "text": "Cloud agent",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "h5",
+      "kind": "rect",
+      "x": 820.0,
+      "y": 110.0,
+      "w": 124.0,
+      "h": 50.0,
+      "text": "Inline suggestions",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 166.0,
+      "w": 254.0,
+      "h": 80.0,
+      "text": "Instructions\n.github/copilot-instructions.md, AGENTS.md, .github/instructions/*.instructions.md",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1c1",
+      "kind": "rect",
+      "x": 300.0,
+      "y": 166.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1c2",
+      "kind": "rect",
+      "x": 430.0,
+      "y": 166.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1c3",
+      "kind": "rect",
+      "x": 560.0,
+      "y": 166.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, from the head branch",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1c4",
+      "kind": "rect",
+      "x": 690.0,
+      "y": 166.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r1c5",
+      "kind": "rect",
+      "x": 820.0,
+      "y": 166.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "No",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 252.0,
+      "w": 254.0,
+      "h": 80.0,
+      "text": "Skills\n.github/skills/<name>/SKILL.md",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2c1",
+      "kind": "rect",
+      "x": 300.0,
+      "y": 252.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, /<name> or by description",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2c2",
+      "kind": "rect",
+      "x": 430.0,
+      "y": 252.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2c3",
+      "kind": "rect",
+      "x": 560.0,
+      "y": 252.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2c4",
+      "kind": "rect",
+      "x": 690.0,
+      "y": 252.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r2c5",
+      "kind": "rect",
+      "x": 820.0,
+      "y": 252.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "No",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 338.0,
+      "w": 254.0,
+      "h": 80.0,
+      "text": "Custom agents\n.github/agents/<name>.agent.md",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3c1",
+      "kind": "rect",
+      "x": 300.0,
+      "y": 338.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, the agents dropdown",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3c2",
+      "kind": "rect",
+      "x": 430.0,
+      "y": 338.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, /agent",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3c3",
+      "kind": "rect",
+      "x": 560.0,
+      "y": 338.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "No",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3c4",
+      "kind": "rect",
+      "x": 690.0,
+      "y": 338.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, from the default branch",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r3c5",
+      "kind": "rect",
+      "x": 820.0,
+      "y": 338.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "No",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 424.0,
+      "w": 254.0,
+      "h": 80.0,
+      "text": "MCP servers\n.mcp.json in the workspace, or ~/.copilot/mcp-config.json",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4c1",
+      "kind": "rect",
+      "x": 300.0,
+      "y": 424.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, if the MCP policy allows",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4c2",
+      "kind": "rect",
+      "x": 430.0,
+      "y": 424.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, if the MCP policy allows; GitHub server built in",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4c3",
+      "kind": "rect",
+      "x": 560.0,
+      "y": 424.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, from repository settings",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4c4",
+      "kind": "rect",
+      "x": 690.0,
+      "y": 424.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "Yes, from repository settings",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "r4c5",
+      "kind": "rect",
+      "x": 820.0,
+      "y": 424.0,
+      "w": 124.0,
+      "h": 80.0,
+      "text": "No",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "foot",
+      "x": 40.0,
+      "y": 530.0,
+      "text": "Inline suggestions use the open file and nearby tabs only. Prompt files (.github/prompts/*.prompt.md) run only in VS Code's Local harness; skills replace them.",
+      "w": 904.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {}
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="title"><text x="317.66" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="317.66" dy="0">Which Copilot surfaces read which customization</tspan></text></g>
+<g id="h0"><path d="M40 110H294V160H40Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="50" y="139.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="start"><tspan x="50" dy="0">Customization (in the repository)</tspan></text></g>
+<g id="h1"><path d="M300 110H424V160H300Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="362" y="139.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="362" dy="0">VS Code chat</tspan></text></g>
+<g id="h2"><path d="M430 110H554V160H430Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="492" y="139.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="492" dy="0">Copilot CLI</tspan></text></g>
+<g id="h3"><path d="M560 110H684V160H560Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="622" y="139.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="622" dy="0">Code review</tspan></text></g>
+<g id="h4"><path d="M690 110H814V160H690Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="752" y="139.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="752" dy="0">Cloud agent</tspan></text></g>
+<g id="h5"><path d="M820 110H944V160H820Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="882" y="131.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="882" dy="0">Inline</tspan><tspan x="882" dy="16.25">suggestions</tspan></text></g>
+<g id="r1"><path d="M40 166H294V246H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="186.5" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Instructions</tspan><tspan x="50" dy="16.25">.github/copilot-instructions.md,</tspan><tspan x="50" dy="16.25">AGENTS.md, .github/instructions/</tspan><tspan x="50" dy="16.25">*.instructions.md</tspan></text></g>
+<g id="r1c1"><path d="M300 166H424V246H300Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="362" y="210.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="362" dy="0">Yes</tspan></text></g>
+<g id="r1c2"><path d="M430 166H554V246H430Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="492" y="210.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="492" dy="0">Yes</tspan></text></g>
+<g id="r1c3"><path d="M560 166H684V246H560Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="622" y="202.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="622" dy="0">Yes, from the</tspan><tspan x="622" dy="16.25">head branch</tspan></text></g>
+<g id="r1c4"><path d="M690 166H814V246H690Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="752" y="210.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="752" dy="0">Yes</tspan></text></g>
+<g id="r1c5"><path d="M820 166H944V246H820Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="882" y="210.88" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="882" dy="0">No</tspan></text></g>
+<g id="r2"><path d="M40 252H294V332H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="288.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Skills</tspan><tspan x="50" dy="16.25">.github/skills/&lt;name&gt;/SKILL.md</tspan></text></g>
+<g id="r2c1"><path d="M300 252H424V332H300Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="362" y="288.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="362" dy="0">Yes, /&lt;name&gt; or</tspan><tspan x="362" dy="16.25">by description</tspan></text></g>
+<g id="r2c2"><path d="M430 252H554V332H430Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="492" y="296.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="492" dy="0">Yes</tspan></text></g>
+<g id="r2c3"><path d="M560 252H684V332H560Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="622" y="296.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="622" dy="0">Yes</tspan></text></g>
+<g id="r2c4"><path d="M690 252H814V332H690Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="752" y="296.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="752" dy="0">Yes</tspan></text></g>
+<g id="r2c5"><path d="M820 252H944V332H820Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="882" y="296.88" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="882" dy="0">No</tspan></text></g>
+<g id="r3"><path d="M40 338H294V418H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="374.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Custom agents</tspan><tspan x="50" dy="16.25">.github/agents/&lt;name&gt;.agent.md</tspan></text></g>
+<g id="r3c1"><path d="M300 338H424V418H300Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="362" y="374.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="362" dy="0">Yes, the agents</tspan><tspan x="362" dy="16.25">dropdown</tspan></text></g>
+<g id="r3c2"><path d="M430 338H554V418H430Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="492" y="382.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="492" dy="0">Yes, /agent</tspan></text></g>
+<g id="r3c3"><path d="M560 338H684V418H560Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="622" y="382.88" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="622" dy="0">No</tspan></text></g>
+<g id="r3c4"><path d="M690 338H814V418H690Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="752" y="374.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="752" dy="0">Yes, from the</tspan><tspan x="752" dy="16.25">default branch</tspan></text></g>
+<g id="r3c5"><path d="M820 338H944V418H820Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="882" y="382.88" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="882" dy="0">No</tspan></text></g>
+<g id="r4"><path d="M40 424H294V504H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="452.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">MCP servers</tspan><tspan x="50" dy="16.25">.mcp.json in the workspace, or ~/</tspan><tspan x="50" dy="16.25">.copilot/mcp-config.json</tspan></text></g>
+<g id="r4c1"><path d="M300 424H424V504H300Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="362" y="460.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="362" dy="0">Yes, if the MCP</tspan><tspan x="362" dy="16.25">policy allows</tspan></text></g>
+<g id="r4c2"><path d="M430 424H554V504H430Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="492" y="444.5" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="492" dy="0">Yes, if the MCP</tspan><tspan x="492" dy="16.25">policy allows;</tspan><tspan x="492" dy="16.25">GitHub server</tspan><tspan x="492" dy="16.25">built in</tspan></text></g>
+<g id="r4c3"><path d="M560 424H684V504H560Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="622" y="452.63" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="622" dy="0">Yes, from</tspan><tspan x="622" dy="16.25">repository</tspan><tspan x="622" dy="16.25">settings</tspan></text></g>
+<g id="r4c4"><path d="M690 424H814V504H690Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="752" y="452.63" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="752" dy="0">Yes, from</tspan><tspan x="752" dy="16.25">repository</tspan><tspan x="752" dy="16.25">settings</tspan></text></g>
+<g id="r4c5"><path d="M820 424H944V504H820Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="882" y="468.88" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="882" dy="0">No</tspan></text></g>
+<g id="foot"><text x="40" y="544" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="40" dy="0">Inline suggestions use the open file and nearby tabs only. Prompt files (.github/prompts/*.prompt.md) run only in VS Code's Local harness; skills</tspan><tspan x="40" dy="17.5">replace them.</tspan></text></g>
+</g>
+</svg>

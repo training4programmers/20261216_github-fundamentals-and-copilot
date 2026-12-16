@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="87c105f48f964808"><![CDATA[
+{
+  "version": 1,
+  "title": "How Copilot handles a request",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 44.0,
+      "y": 40.0,
+      "text": "How Copilot handles a request",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "service",
+      "kind": "rect",
+      "x": 218.0,
+      "y": 176.0,
+      "w": 572.0,
+      "h": 172.0,
+      "text": "",
+      "style": {
+        "fill": "none",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": 8.0,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "servicelabel",
+      "x": 232.0,
+      "y": 186.0,
+      "text": "GitHub Copilot service",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "editor1",
+      "kind": "rect",
+      "x": 44.0,
+      "y": 226.0,
+      "w": 160.0,
+      "h": 96.0,
+      "text": "Your editor\ngathers context and builds the prompt",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "proxy",
+      "kind": "rect",
+      "x": 234.0,
+      "y": 226.0,
+      "w": 160.0,
+      "h": 96.0,
+      "text": "Proxy\nblocks prompt manipulation, filters toxic content",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "model",
+      "kind": "rect",
+      "x": 424.0,
+      "y": 226.0,
+      "w": 160.0,
+      "h": 96.0,
+      "text": "Model\ngenerates a response",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "post",
+      "kind": "rect",
+      "x": 614.0,
+      "y": 226.0,
+      "w": 160.0,
+      "h": 96.0,
+      "text": "Post-processing\ntoxicity, code-quality, and public-code filters",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "editor2",
+      "kind": "rect",
+      "x": 804.0,
+      "y": 226.0,
+      "w": 160.0,
+      "h": 96.0,
+      "text": "Your editor\nshows the suggestion or answer",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "editor1",
+      "to": "proxy",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "proxy",
+      "to": "model",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "model",
+      "to": "post",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "post",
+      "to": "editor2",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "context",
+      "kind": "note",
+      "x": 44.0,
+      "y": 400.0,
+      "w": 200.0,
+      "h": 100.0,
+      "text": "Context: the current file and cursor, open tabs, instructions files (chat), and what you attach or type",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "context",
+      "to": "editor1",
+      "route": "straight",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "outcome",
+      "kind": "note",
+      "x": 764.0,
+      "y": 400.0,
+      "w": 200.0,
+      "h": 100.0,
+      "text": "You decide: Tab accepts, Ctrl+Right accepts a word, keep typing to ignore it, Esc dismisses",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "editor2",
+      "to": "outcome",
+      "route": "straight",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "note",
+      "x": 300.0,
+      "y": 420.0,
+      "text": "On Business and Enterprise, prompts and suggestions aren't used to train models, and prompts in the IDE, the CLI, and the Copilot app aren't retained by default.",
+      "w": 420.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 6
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M204 274L225 274" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M234 274L224 278L224 270Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M394 274L415 274" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M424 274L414 278L414 270Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M584 274L605 274" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M614 274L604 278L604 270Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M774 274L795 274" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M804 274L794 278L794 270Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M144 400L126.24 330.72" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M124 322L130.36 330.69L122.61 332.68Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M884 322L866.24 391.28" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M864 400L862.61 389.32L870.36 391.31Z" fill="#6b6a66"/></g>
+<g id="title"><text x="215.95" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="215.95" dy="0">How Copilot handles a request</tspan></text></g>
+<g id="service"><path d="M226 176H782A8 8 0 0 1 790 184V340A8 8 0 0 1 782 348H226A8 8 0 0 1 218 340V184A8 8 0 0 1 226 176Z" fill="none" stroke="#5b6672" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="servicelabel"><text x="305.61" y="200" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="305.61" dy="0">GitHub Copilot service</tspan></text></g>
+<g id="editor1"><path d="M44 226H204V322H44Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="124" y="262.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="124" dy="0">Your editor</tspan><tspan x="124" dy="16.25">gathers context and</tspan><tspan x="124" dy="16.25">builds the prompt</tspan></text></g>
+<g id="proxy"><path d="M234 226H394V322H234Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="314" y="254.5" font-family="IBM Plex Sans" font-size="13" fill="#2a2160" text-anchor="middle"><tspan x="314" dy="0">Proxy</tspan><tspan x="314" dy="16.25">blocks prompt</tspan><tspan x="314" dy="16.25">manipulation, filters</tspan><tspan x="314" dy="16.25">toxic content</tspan></text></g>
+<g id="model"><path d="M424 226H584V322H424Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="504" y="270.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="504" dy="0">Model</tspan><tspan x="504" dy="16.25">generates a response</tspan></text></g>
+<g id="post"><path d="M614 226H774V322H614Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="694" y="262.63" font-family="IBM Plex Sans" font-size="13" fill="#2a2160" text-anchor="middle"><tspan x="694" dy="0">Post-processing</tspan><tspan x="694" dy="16.25">toxicity, code-quality,</tspan><tspan x="694" dy="16.25">and public-code filters</tspan></text></g>
+<g id="editor2"><path d="M804 226H964V322H804Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="884" y="262.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="884" dy="0">Your editor</tspan><tspan x="884" dy="16.25">shows the suggestion</tspan><tspan x="884" dy="16.25">or answer</tspan></text></g>
+<g id="context"><path d="M44 400L226 400L244 418L244 500L44 500Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><path d="M226 400L226 418L244 418" fill="none" stroke="#b07d00" stroke-width="1.5"/><text x="54" y="430.5" font-family="IBM Plex Sans" font-size="13" fill="#5c4100" text-anchor="start"><tspan x="54" dy="0">Context: the current file and</tspan><tspan x="54" dy="16.25">cursor, open tabs, instructions</tspan><tspan x="54" dy="16.25">files (chat), and what you</tspan><tspan x="54" dy="16.25">attach or type</tspan></text></g>
+<g id="outcome"><path d="M764 400L946 400L964 418L964 500L764 500Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><path d="M946 400L946 418L964 418" fill="none" stroke="#2f8a2f" stroke-width="1.5"/><text x="774" y="430.5" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="start"><tspan x="774" dy="0">You decide: Tab accepts,</tspan><tspan x="774" dy="16.25">Ctrl+Right accepts a word,</tspan><tspan x="774" dy="16.25">keep typing to ignore it, Esc</tspan><tspan x="774" dy="16.25">dismisses</tspan></text></g>
+<g id="note"><text x="300" y="434" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="300" dy="0">On Business and Enterprise, prompts and suggestions aren't used</tspan><tspan x="300" dy="17.5">to train models, and prompts in the IDE, the CLI, and the Copilot</tspan><tspan x="300" dy="17.5">app aren't retained by default.</tspan></text></g>
+</g>
+</svg>

@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="922c29c8afd5dbda"><![CDATA[
+{
+  "version": 1,
+  "title": "The GitHub flow",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 48.0,
+      "y": 40.0,
+      "text": "The GitHub flow",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "branch",
+      "kind": "rect",
+      "x": 48.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Branch\nnamed for the work",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "commit",
+      "kind": "rect",
+      "x": 204.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Commit\nsmall, described",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "pr",
+      "kind": "rect",
+      "x": 360.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Pull request\ndescribe, link issue",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "review",
+      "kind": "rect",
+      "x": 516.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Review\ncomments, checks",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "merge",
+      "kind": "rect",
+      "x": 672.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Merge\ninto main",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "deploy",
+      "kind": "rect",
+      "x": 828.0,
+      "y": 200.0,
+      "w": 136.0,
+      "h": 72.0,
+      "text": "Delete the branch\nafter it merges",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "branch",
+      "to": "commit",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "commit",
+      "to": "pr",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "pr",
+      "to": "review",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "review",
+      "to": "merge",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "merge",
+      "to": "deploy",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "review",
+      "to": "commit",
+      "from_side": "top",
+      "to_side": "top",
+      "label": "changes requested",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "m0",
+      "kind": "ellipse",
+      "x": 60.0,
+      "y": 430.0,
+      "w": 22.0,
+      "h": 22.0,
+      "text": "",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "m1",
+      "kind": "ellipse",
+      "x": 105.0,
+      "y": 430.0,
+      "w": 22.0,
+      "h": 22.0,
+      "text": "",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "m2",
+      "kind": "ellipse",
+      "x": 729.0,
+      "y": 430.0,
+      "w": 22.0,
+      "h": 22.0,
+      "text": "",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "m3",
+      "kind": "ellipse",
+      "x": 930.0,
+      "y": 430.0,
+      "w": 22.0,
+      "h": 22.0,
+      "text": "",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "mainlabel",
+      "x": 48.0,
+      "y": 462.0,
+      "text": "main",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": "mono",
+        "font_size": 16.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "m0",
+      "to": "m1",
+      "route": "straight",
+      "end_arrow": "none",
+      "style": {
+        "fill": null,
+        "stroke": "#4a3aa7",
+        "stroke_width": 3.0,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn8",
+      "from": "m1",
+      "to": "m2",
+      "route": "straight",
+      "end_arrow": "none",
+      "style": {
+        "fill": null,
+        "stroke": "#4a3aa7",
+        "stroke_width": 3.0,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "m2",
+      "to": "m3",
+      "route": "straight",
+      "style": {
+        "fill": null,
+        "stroke": "#4a3aa7",
+        "stroke_width": 3.0,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn10",
+      "from": "m1",
+      "to": "branch",
+      "route": "straight",
+      "label": "from main"
+    },
+    {
+      "type": "connector",
+      "id": "conn11",
+      "from": "merge",
+      "to": "m2",
+      "route": "straight",
+      "label": "into main"
+    },
+    {
+      "type": "label",
+      "id": "note",
+      "x": 48.0,
+      "y": 520.0,
+      "text": "Every change reaches main through a reviewed pull request. A closing keyword in the pull request (Closes #12) closes the linked issue when it merges into the default branch.",
+      "w": 900.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 11
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M184 236L195 236" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M204 236L194 240L194 232Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M340 236L351 236" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M360 236L350 240L350 232Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M496 236L507 236" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M516 236L506 240L506 232Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M652 236L663 236" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M672 236L662 240L662 232Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M808 236L819 236" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M828 236L818 240L818 232Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M584 200L584 184L272 184L272 191" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M272 200L268 190L276 190Z" fill="#6b6a66"/><rect x="374.05" y="174.38" width="116.9" height="19.25" rx="2" fill="#ffffff"/><text x="432.5" y="188.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="432.5" dy="0">changes requested</tspan></text></g>
+<g id="conn7"><path d="M82 441L105 441" fill="none" stroke="#4a3aa7" stroke-width="3"/></g>
+<g id="conn8"><path d="M127 441L729 441" fill="none" stroke="#4a3aa7" stroke-width="3"/></g>
+<g id="conn9"><path d="M751 441L912 441" fill="none" stroke="#4a3aa7" stroke-width="3"/><path d="M930 441L910 449L910 433Z" fill="#4a3aa7"/></g>
+<g id="conn10"><path d="M116 430L116 281" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M116 272L120 282L112 282Z" fill="#6b6a66"/><rect x="83.23" y="345.88" width="65.54" height="19.25" rx="2" fill="#ffffff"/><text x="116" y="360.38" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="116" dy="0">from main</tspan></text></g>
+<g id="conn11"><path d="M740 272L740 421" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M740 430L736 420L744 420Z" fill="#6b6a66"/><rect x="709.79" y="336.88" width="60.42" height="19.25" rx="2" fill="#ffffff"/><text x="740" y="351.38" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="740" dy="0">into main</tspan></text></g>
+<g id="title"><text x="139.07" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="139.07" dy="0">The GitHub flow</tspan></text></g>
+<g id="branch"><path d="M48 200H184V272H48Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="116" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="116" dy="0">Branch</tspan><tspan x="116" dy="16.25">named for the work</tspan></text></g>
+<g id="commit"><path d="M204 200H340V272H204Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="272" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="272" dy="0">Commit</tspan><tspan x="272" dy="16.25">small, described</tspan></text></g>
+<g id="pr"><path d="M360 200H496V272H360Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="428" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="428" dy="0">Pull request</tspan><tspan x="428" dy="16.25">describe, link issue</tspan></text></g>
+<g id="review"><path d="M516 200H652V272H516Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="584" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="584" dy="0">Review</tspan><tspan x="584" dy="16.25">comments, checks</tspan></text></g>
+<g id="merge"><path d="M672 200H808V272H672Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="740" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="740" dy="0">Merge</tspan><tspan x="740" dy="16.25">into main</tspan></text></g>
+<g id="deploy"><path d="M828 200H964V272H828Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="896" y="232.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="896" dy="0">Delete the branch</tspan><tspan x="896" dy="16.25">after it merges</tspan></text></g>
+<g id="m0"><path d="M60 441A11 11 0 1 0 82 441A11 11 0 1 0 60 441Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/></g>
+<g id="m1"><path d="M105 441A11 11 0 1 0 127 441A11 11 0 1 0 105 441Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/></g>
+<g id="m2"><path d="M729 441A11 11 0 1 0 751 441A11 11 0 1 0 729 441Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/></g>
+<g id="m3"><path d="M930 441A11 11 0 1 0 952 441A11 11 0 1 0 930 441Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/></g>
+<g id="mainlabel"><text x="67.2" y="477.76" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="67.2" dy="0">main</tspan></text></g>
+<g id="note"><text x="48" y="534" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="48" dy="0">Every change reaches main through a reviewed pull request. A closing keyword in the pull request (Closes #12) closes the linked issue when it</tspan><tspan x="48" dy="17.5">merges into the default branch.</tspan></text></g>
+</g>
+</svg>

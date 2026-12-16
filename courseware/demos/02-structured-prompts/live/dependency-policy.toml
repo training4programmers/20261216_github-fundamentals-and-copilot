@@ -1,0 +1,39 @@
+# Direct dependencies approved for this service.
+#
+# A package may appear in pyproject.toml (dependencies or any dependency group) only once it is
+# listed here with its license and the reference of the engineering review board decision that
+# approved it. Add the entry in the same pull request that adds the dependency; the reviewer
+# checks the reference. scripts/check_dependencies.py enforces this in CI.
+#
+# Licenses accepted without legal review: MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, ISC,
+# PSF-2.0. Any other license needs a legal review reference as well.
+
+[packages.fastapi]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"
+
+[packages.pydantic]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"
+
+[packages.pydantic-settings]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"
+
+[packages.sqlalchemy]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"
+
+[packages.pytest]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"
+
+[packages.ruff]
+license = "MIT"
+approved = "2025-02-11"
+reference = "ERB-0092"

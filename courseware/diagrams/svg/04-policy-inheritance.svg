@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="38d3ecedd77db3f5"><![CDATA[
+{
+  "version": 1,
+  "title": "How Copilot policies reach a developer",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 40.0,
+      "y": 40.0,
+      "text": "How Copilot policies reach a developer",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "ent",
+      "kind": "rect",
+      "x": 354.0,
+      "y": 96.0,
+      "w": 300.0,
+      "h": 64.0,
+      "text": "Enterprise\nAI controls: one setting per Copilot feature",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "enabled",
+      "kind": "rect",
+      "x": 150.0,
+      "y": 210.0,
+      "w": 170.0,
+      "h": 54.0,
+      "text": "Enabled",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "disabled",
+      "kind": "rect",
+      "x": 400.0,
+      "y": 210.0,
+      "w": 170.0,
+      "h": 54.0,
+      "text": "Disabled",
+      "style": {
+        "fill": "#fbe3e3",
+        "stroke": "#c93434",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#7a1d1d",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "nopolicy",
+      "kind": "rect",
+      "x": 718.0,
+      "y": 210.0,
+      "w": 170.0,
+      "h": 54.0,
+      "text": "Let organizations decide",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "ent",
+      "to": "enabled",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "ent",
+      "to": "disabled",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "ent",
+      "to": "nopolicy",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    {
+      "type": "shape",
+      "id": "final",
+      "kind": "rect",
+      "x": 150.0,
+      "y": 314.0,
+      "w": 420.0,
+      "h": 64.0,
+      "text": "Final: every organization in the enterprise gets this setting and can't change it",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "org",
+      "kind": "rect",
+      "x": 658.0,
+      "y": 314.0,
+      "w": 290.0,
+      "h": 64.0,
+      "text": "Organization owner decides\nSettings > Copilot > Policies and Models",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "enabled",
+      "to": "final",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "disabled",
+      "to": "final",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "nopolicy",
+      "to": "org",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "dev",
+      "kind": "rect",
+      "x": 354.0,
+      "y": 440.0,
+      "w": 300.0,
+      "h": 70.0,
+      "text": "What a developer can use\nin the IDE, on GitHub.com, and in the CLI",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "final",
+      "to": "dev",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    {
+      "type": "connector",
+      "id": "conn8",
+      "from": "org",
+      "to": "dev",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    {
+      "type": "shape",
+      "id": "seat",
+      "kind": "note",
+      "x": 40.0,
+      "y": 440.0,
+      "w": 230.0,
+      "h": 70.0,
+      "text": "A Copilot seat, assigned by the organization to the user or a team",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "excl",
+      "kind": "note",
+      "x": 738.0,
+      "y": 440.0,
+      "w": 230.0,
+      "h": 70.0,
+      "text": "Content exclusions: files Copilot leaves out of context",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "seat",
+      "to": "dev",
+      "route": "straight",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn10",
+      "from": "excl",
+      "to": "dev",
+      "route": "straight",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "foot",
+      "x": 40.0,
+      "y": 540.0,
+      "text": "A policy the enterprise hasn't set follows its default policy for new features and clients; preview features stay off until someone turns them on.",
+      "w": 928.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 10
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M504 160L504 185L235 185L235 201" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M235 210L231 200L239 200Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M504 160L504 185L485 185L485 201" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M485 210L481 200L489 200Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M504 160L504 185L803 185L803 201" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M803 210L799 200L807 200Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M235 264L351.64 310.66" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M360 314L349.23 314L352.2 306.57Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M485 264L368.36 310.66" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M360 314L367.8 306.57L370.77 314Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M803 264L803 305" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M803 314L799 304L807 304Z" fill="#6b6a66"/></g>
+<g id="conn7"><path d="M360 378L360 409L504 409L504 431" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M504 440L500 430L508 430Z" fill="#6b6a66"/></g>
+<g id="conn8"><path d="M803 378L803 409L504 409L504 431" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M504 440L500 430L508 430Z" fill="#6b6a66"/></g>
+<g id="conn9"><path d="M270 475L345 475" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M354 475L344 479L344 471Z" fill="#6b6a66"/></g>
+<g id="conn10"><path d="M738 475L663 475" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M654 475L664 471L664 479Z" fill="#6b6a66"/></g>
+<g id="title"><text x="258.24" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="258.24" dy="0">How Copilot policies reach a developer</tspan></text></g>
+<g id="ent"><path d="M354 96H654V160H354Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="504" y="124.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="504" dy="0">Enterprise</tspan><tspan x="504" dy="16.25">AI controls: one setting per Copilot feature</tspan></text></g>
+<g id="enabled"><path d="M150 210H320V264H150Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="235" y="241.88" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="235" dy="0">Enabled</tspan></text></g>
+<g id="disabled"><path d="M400 210H570V264H400Z" fill="#fbe3e3" stroke="#c93434" stroke-width="1.5"/><text x="485" y="241.88" font-family="IBM Plex Sans" font-size="13" fill="#7a1d1d" text-anchor="middle"><tspan x="485" dy="0">Disabled</tspan></text></g>
+<g id="nopolicy"><path d="M718 210H888V264H718Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="803" y="241.88" font-family="IBM Plex Sans" font-size="13" fill="#25303a" text-anchor="middle"><tspan x="803" dy="0">Let organizations decide</tspan></text></g>
+<g id="final"><path d="M150 314H570V378H150Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="360" y="342.75" font-family="IBM Plex Sans" font-size="13" fill="#3a3937" text-anchor="middle"><tspan x="360" dy="0">Final: every organization in the enterprise gets this setting and can't</tspan><tspan x="360" dy="16.25">change it</tspan></text></g>
+<g id="org"><path d="M658 314H948V378H658Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="803" y="342.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="803" dy="0">Organization owner decides</tspan><tspan x="803" dy="16.25">Settings &gt; Copilot &gt; Policies and Models</tspan></text></g>
+<g id="dev"><path d="M354 440H654V510H354Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="504" y="471.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#0a4d36" text-anchor="middle"><tspan x="504" dy="0">What a developer can use</tspan><tspan x="504" dy="16.25">in the IDE, on GitHub.com, and in the CLI</tspan></text></g>
+<g id="seat"><path d="M40 440L254.6 440L270 455.4L270 510L40 510Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><path d="M254.6 440L254.6 455.4L270 455.4" fill="none" stroke="#b07d00" stroke-width="1.5"/><text x="50" y="471.75" font-family="IBM Plex Sans" font-size="13" fill="#5c4100" text-anchor="start"><tspan x="50" dy="0">A Copilot seat, assigned by the</tspan><tspan x="50" dy="16.25">organization to the user or a team</tspan></text></g>
+<g id="excl"><path d="M738 440L952.6 440L968 455.4L968 510L738 510Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><path d="M952.6 440L952.6 455.4L968 455.4" fill="none" stroke="#b07d00" stroke-width="1.5"/><text x="748" y="471.75" font-family="IBM Plex Sans" font-size="13" fill="#5c4100" text-anchor="start"><tspan x="748" dy="0">Content exclusions: files Copilot</tspan><tspan x="748" dy="16.25">leaves out of context</tspan></text></g>
+<g id="foot"><text x="40" y="554" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="40" dy="0">A policy the enterprise hasn't set follows its default policy for new features and clients; preview features stay off until someone turns them on.</tspan></text></g>
+</g>
+</svg>

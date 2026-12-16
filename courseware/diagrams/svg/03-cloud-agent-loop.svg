@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="1f8e3db8fac5db0c"><![CDATA[
+{
+  "version": 1,
+  "title": "Delegating an issue to the cloud agent",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 40.0,
+      "y": 40.0,
+      "text": "Delegating an issue to the cloud agent",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "env",
+      "kind": "rect",
+      "x": 398.0,
+      "y": 120.0,
+      "w": 546.0,
+      "h": 170.0,
+      "text": "",
+      "style": {
+        "fill": "none",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": 8.0,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "envlabel",
+      "x": 412.0,
+      "y": 132.0,
+      "text": "Agent session in a GitHub Actions environment (firewalled)",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "issue",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 170.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Issue\nwith the problem and the steps to check",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "assign",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 170.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Assign to Copilot",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "setup",
+      "kind": "rect",
+      "x": 412.0,
+      "y": 170.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Set up the environment from copilot-setup-steps.yml",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "work",
+      "kind": "rect",
+      "x": 598.0,
+      "y": 170.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Plan, edit, and run the tests",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "push",
+      "kind": "rect",
+      "x": 784.0,
+      "y": 170.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Push commits to a copilot/ branch",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "issue",
+      "to": "assign",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "assign",
+      "to": "setup",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "setup",
+      "to": "work",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "work",
+      "to": "push",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "pr",
+      "kind": "rect",
+      "x": 784.0,
+      "y": 400.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Pull request\nCopilot asks you to review",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "gate",
+      "kind": "rect",
+      "x": 598.0,
+      "y": 400.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Approve and run workflows\nCI waits for a person",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "review",
+      "kind": "rect",
+      "x": 412.0,
+      "y": 400.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Human review\nby someone other than the person who asked",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "merge",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 400.0,
+      "w": 146.0,
+      "h": 90.0,
+      "text": "Merge",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "push",
+      "to": "pr",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "pr",
+      "to": "gate",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "gate",
+      "to": "review",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn8",
+      "from": "review",
+      "to": "merge",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "review",
+      "to": "work",
+      "from_side": "top",
+      "to_side": "bottom",
+      "label": "@copilot comment",
+      "label_at": 0.3,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "reads",
+      "x": 40.0,
+      "y": 530.0,
+      "text": "The agent reads the repository's instructions, skills, and custom agents, and you can follow its session log. Each session uses AI Credits and Actions minutes. A task started from the Agents tab can run in a cloud sandbox instead, which skips copilot-setup-steps.yml.",
+      "w": 900.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": "left",
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 9
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M186 215L217 215" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M226 215L216 219L216 211Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M372 215L403 215" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M412 215L402 219L402 211Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M558 215L589 215" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M598 215L588 219L588 211Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M744 215L775 215" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M784 215L774 219L774 211Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M857 260L857 391" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M857 400L853 390L861 390Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M784 445L753 445" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M744 445L754 441L754 449Z" fill="#6b6a66"/></g>
+<g id="conn7"><path d="M598 445L567 445" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M558 445L568 441L568 449Z" fill="#6b6a66"/></g>
+<g id="conn8"><path d="M412 445L381 445" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M372 445L382 441L382 449Z" fill="#6b6a66"/></g>
+<g id="conn9"><path d="M485 400L485 330L671 330L671 269" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M671 260L675 270L667 270Z" fill="#6b6a66"/><rect x="452.06" y="320.38" width="116.08" height="19.25" rx="2" fill="#ffffff"/><text x="510.1" y="334.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="510.1" dy="0">@copilot comment</tspan></text></g>
+<g id="title"><text x="253.7" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="253.7" dy="0">Delegating an issue to the cloud agent</tspan></text></g>
+<g id="env"><path d="M406 120H936A8 8 0 0 1 944 128V282A8 8 0 0 1 936 290H406A8 8 0 0 1 398 282V128A8 8 0 0 1 406 120Z" fill="none" stroke="#5b6672" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="envlabel"><text x="605.55" y="146" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="605.55" dy="0">Agent session in a GitHub Actions environment (firewalled)</tspan></text></g>
+<g id="issue"><path d="M40 170H186V260H40Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="113" y="203.63" font-family="IBM Plex Sans" font-size="13" fill="#25303a" text-anchor="middle"><tspan x="113" dy="0">Issue</tspan><tspan x="113" dy="16.25">with the problem and</tspan><tspan x="113" dy="16.25">the steps to check</tspan></text></g>
+<g id="assign"><path d="M226 170H372V260H226Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="299" y="219.88" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="299" dy="0">Assign to Copilot</tspan></text></g>
+<g id="setup"><path d="M412 170H558V260H412Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="485" y="195.5" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="485" dy="0">Set up the</tspan><tspan x="485" dy="16.25">environment from</tspan><tspan x="485" dy="16.25">copilot-setup-</tspan><tspan x="485" dy="16.25">steps.yml</tspan></text></g>
+<g id="work"><path d="M598 170H744V260H598Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="671" y="211.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="671" dy="0">Plan, edit, and run</tspan><tspan x="671" dy="16.25">the tests</tspan></text></g>
+<g id="push"><path d="M784 170H930V260H784Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="857" y="211.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="857" dy="0">Push commits to a</tspan><tspan x="857" dy="16.25">copilot/ branch</tspan></text></g>
+<g id="pr"><path d="M784 400H930V490H784Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="857" y="433.63" font-family="IBM Plex Sans" font-size="13" fill="#2a2160" text-anchor="middle"><tspan x="857" dy="0">Pull request</tspan><tspan x="857" dy="16.25">Copilot asks you to</tspan><tspan x="857" dy="16.25">review</tspan></text></g>
+<g id="gate"><path d="M598 400H744V490H598Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="671" y="433.63" font-family="IBM Plex Sans" font-size="13" fill="#5c4100" text-anchor="middle"><tspan x="671" dy="0">Approve and run</tspan><tspan x="671" dy="16.25">workflows</tspan><tspan x="671" dy="16.25">CI waits for a person</tspan></text></g>
+<g id="review"><path d="M412 400H558V490H412Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="485" y="425.5" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="485" dy="0">Human review</tspan><tspan x="485" dy="16.25">by someone other</tspan><tspan x="485" dy="16.25">than the person who</tspan><tspan x="485" dy="16.25">asked</tspan></text></g>
+<g id="merge"><path d="M226 400H372V490H226Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="299" y="449.88" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#1c4d1c" text-anchor="middle"><tspan x="299" dy="0">Merge</tspan></text></g>
+<g id="reads"><text x="40" y="544" font-family="IBM Plex Sans" font-size="14" fill="#6b6a66" text-anchor="start"><tspan x="40" dy="0">The agent reads the repository's instructions, skills, and custom agents, and you can follow its session log. Each session uses AI Credits and</tspan><tspan x="40" dy="17.5">Actions minutes. A task started from the Agents tab can run in a cloud sandbox instead, which skips copilot-setup-steps.yml.</tspan></text></g>
+</g>
+</svg>

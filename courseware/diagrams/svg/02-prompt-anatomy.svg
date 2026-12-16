@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="ac3cb9dee2924d24"><![CDATA[
+{
+  "version": 1,
+  "title": "The parts of a prompt",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 40.0,
+      "y": 40.0,
+      "text": "The parts of a prompt",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 24.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "goal",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 110.0,
+      "w": 270.0,
+      "h": 64.0,
+      "text": "Goal: what should exist when it's done",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "context",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 190.0,
+      "w": 270.0,
+      "h": 64.0,
+      "text": "Context: the files, docs, and facts Copilot needs (it also gathers some itself)",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "constraints",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 270.0,
+      "w": 270.0,
+      "h": 64.0,
+      "text": "Constraints: the rules that must hold, such as the ADRs",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "examples",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 350.0,
+      "w": 270.0,
+      "h": 64.0,
+      "text": "Examples: inputs and the outputs that are correct",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "format",
+      "kind": "rect",
+      "x": 40.0,
+      "y": 430.0,
+      "w": 270.0,
+      "h": 64.0,
+      "text": "Output format: which files, code or a list, tests included",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": "left",
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "prompt",
+      "kind": "rect",
+      "x": 390.0,
+      "y": 262.0,
+      "w": 150.0,
+      "h": 80.0,
+      "text": "Prompt",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 18.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "response",
+      "kind": "rect",
+      "x": 600.0,
+      "y": 262.0,
+      "w": 150.0,
+      "h": 80.0,
+      "text": "Copilot's response",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "review",
+      "kind": "rect",
+      "x": 810.0,
+      "y": 262.0,
+      "w": 160.0,
+      "h": 80.0,
+      "text": "Your review\ntests pass, rules hold",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "context",
+      "to": "prompt",
+      "to_side": "left"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "constraints",
+      "to": "prompt",
+      "to_side": "left"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "examples",
+      "to": "prompt",
+      "to_side": "left"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "prompt",
+      "to": "response",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "response",
+      "to": "review",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn8",
+      "from": "review",
+      "to": "prompt",
+      "from_side": "bottom",
+      "to_side": "bottom",
+      "label": "a specific follow-up, or a new chat",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "goal",
+      "to": "prompt",
+      "from_side": "right",
+      "to_side": "left"
+    },
+    {
+      "type": "connector",
+      "id": "conn10",
+      "from": "format",
+      "to": "prompt",
+      "from_side": "right",
+      "to_side": "left"
+    }
+  ],
+  "next_id": {
+    "conn": 10
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn2"><path d="M310 222L350 222L350 302L381 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M390 302L380 306L380 298Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M310 302L381 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M390 302L380 306L380 298Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M310 382L350 382L350 302L381 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M390 302L380 306L380 298Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M540 302L591 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M600 302L590 306L590 298Z" fill="#6b6a66"/></g>
+<g id="conn7"><path d="M750 302L801 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M810 302L800 306L800 298Z" fill="#6b6a66"/></g>
+<g id="conn8"><path d="M890 342L890 358L465 358L465 351" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M465 342L469 352L461 352Z" fill="#6b6a66"/><rect x="580.05" y="348.38" width="203.9" height="19.25" rx="2" fill="#ffffff"/><text x="682" y="362.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="682" dy="0">a specific follow-up, or a new chat</tspan></text></g>
+<g id="conn9"><path d="M310 142L350 142L350 302L381 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M390 302L380 306L380 298Z" fill="#6b6a66"/></g>
+<g id="conn10"><path d="M310 462L350 462L350 302L381 302" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M390 302L380 306L380 298Z" fill="#6b6a66"/></g>
+<g id="title"><text x="161.15" y="64" font-family="IBM Plex Sans" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="161.15" dy="0">The parts of a prompt</tspan></text></g>
+<g id="goal"><path d="M40 110H310V174H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="146.88" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Goal: what should exist when it's done</tspan></text></g>
+<g id="context"><path d="M40 190H310V254H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="218.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Context: the files, docs, and facts Copilot</tspan><tspan x="50" dy="16.25">needs (it also gathers some itself)</tspan></text></g>
+<g id="constraints"><path d="M40 270H310V334H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="298.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Constraints: the rules that must hold, such</tspan><tspan x="50" dy="16.25">as the ADRs</tspan></text></g>
+<g id="examples"><path d="M40 350H310V414H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="378.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Examples: inputs and the outputs that are</tspan><tspan x="50" dy="16.25">correct</tspan></text></g>
+<g id="format"><path d="M40 430H310V494H40Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="50" y="458.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="start"><tspan x="50" dy="0">Output format: which files, code or a list,</tspan><tspan x="50" dy="16.25">tests included</tspan></text></g>
+<g id="prompt"><path d="M390 262H540V342H390Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="465" y="308.75" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="465" dy="0">Prompt</tspan></text></g>
+<g id="response"><path d="M600 262H750V342H600Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="675" y="306.88" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="675" dy="0">Copilot's response</tspan></text></g>
+<g id="review"><path d="M810 262H970V342H810Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="890" y="298.75" font-family="IBM Plex Sans" font-size="13" fill="#1c4d1c" text-anchor="middle"><tspan x="890" dy="0">Your review</tspan><tspan x="890" dy="16.25">tests pass, rules hold</tspan></text></g>
+</g>
+</svg>
